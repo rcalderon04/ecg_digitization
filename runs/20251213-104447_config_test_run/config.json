@@ -1,0 +1,10 @@
+{
+    "data_dir": "./data",
+    "batch_size": 4,
+    "learning_rate": 0.0005,
+    "num_epochs": 1,
+    "hidden_dim": 256,
+    "dropout_rate": 0.3,
+    "seq_len": 5000,
+    "experiment_name": "config_test_run"
+}
